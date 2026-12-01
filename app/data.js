@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-01T00:36:00Z",
-  "updated": "2026-11-28T06:36:00Z",
+  "checked": "2026-12-01T06:36:00Z",
+  "updated": "2026-12-01T06:36:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -330,6 +330,10 @@ window.PHP2SHELL_DATA = {
     "zaphosting": {
       "name": "ZAP-Hosting",
       "url": "https://zap-hosting.com/en/blog/2026/10/critical-php-vulnerabilities-patched-in-30-minutes/"
+    },
+    "cybernewshosts": {
+      "name": "Cybernews",
+      "url": "https://cybernews.com/best-web-hosting/how-shared-web-hosting-providers-responded-to-php2shell/"
     }
   },
   "sites": [
@@ -1516,6 +1520,16 @@ window.PHP2SHELL_DATA = {
       "status": "protected",
       "note": "Says it patched its PHP hosting less than 30 minutes after the 21 Oct release. Covers the October fixes.",
       "source": "zaphosting"
+    },
+    {
+      "name": "IONOS",
+      "domain": "ionos.com",
+      "category": "Hosting & Infrastructure",
+      "country": "Germany",
+      "status": "protected",
+      "note": "Completed its PHP2Shell patch rollout across its servers, per a Cybernews survey of hosts. Covers the October fixes; single report.",
+      "source": "cybernewshosts",
+      "unconfirmed": true
     }
   ]
 };
