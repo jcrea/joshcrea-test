@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-02T06:36:00Z",
-  "updated": "2026-12-01T06:36:00Z",
+  "checked": "2026-12-02T12:35:00Z",
+  "updated": "2026-12-02T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -334,6 +334,14 @@ window.PHP2SHELL_DATA = {
     "cybernewshosts": {
       "name": "Cybernews",
       "url": "https://cybernews.com/best-web-hosting/how-shared-web-hosting-providers-responded-to-php2shell/"
+    },
+    "irishexaminer": {
+      "name": "Irish Examiner",
+      "url": "https://www.irishexaminer.com/world/arid-41927378.html"
+    },
+    "techinsiderie": {
+      "name": "Tech Insider (Ireland)",
+      "url": "https://tech-insider.org/ie/?p=1886"
     }
   },
   "sites": [
@@ -1529,6 +1537,25 @@ window.PHP2SHELL_DATA = {
       "status": "protected",
       "note": "Completed its PHP2Shell patch rollout across its servers, per a Cybernews survey of hosts. Covers the October fixes; single report.",
       "source": "cybernewshosts",
+      "unconfirmed": true
+    },
+    {
+      "name": "The Journal",
+      "domain": "thejournal.ie",
+      "category": "News & Media",
+      "country": "Ireland",
+      "status": "recovering",
+      "note": "Went offline temporarily on the morning of 22 Oct while it bolstered its defences, per its own notice. The site is back up; no patch statement found.",
+      "source": "irishexaminer"
+    },
+    {
+      "name": "Woodie's",
+      "domain": "woodies.ie",
+      "category": "E-commerce & Retail",
+      "country": "Ireland",
+      "status": "offline",
+      "note": "Reported as taking its website offline on 21 Oct in response to the Irish NCSC advisory. Single report; no restoration notice found, so it may be back by now.",
+      "source": "techinsiderie",
       "unconfirmed": true
     }
   ]
