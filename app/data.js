@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-03T06:36:00Z",
-  "updated": "2026-12-02T12:35:00Z",
+  "checked": "2026-12-03T12:35:00Z",
+  "updated": "2026-12-03T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -342,6 +342,14 @@ window.PHP2SHELL_DATA = {
     "techinsiderie": {
       "name": "Tech Insider (Ireland)",
       "url": "https://tech-insider.org/ie/?p=1886"
+    },
+    "acsia": {
+      "name": "ACS Information Age",
+      "url": "https://ia.acs.org.au/article/2026/govt-sites-go-down-after-ai-finds--critical--php-vulnerabilities.html"
+    },
+    "canberratimes": {
+      "name": "Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9373541/asd-website-down-after-global-cyber-security-flaw-exposed/"
     }
   },
   "sites": [
@@ -1556,6 +1564,26 @@ window.PHP2SHELL_DATA = {
       "status": "offline",
       "note": "Reported as taking its website offline on 21 Oct in response to the Irish NCSC advisory. Single report; no restoration notice found, so it may be back by now.",
       "source": "techinsiderie",
+      "unconfirmed": true
+    },
+    {
+      "name": "Australian Cyber Security Centre (cyber.gov.au)",
+      "domain": "cyber.gov.au",
+      "category": "Government",
+      "country": "Australia",
+      "status": "recovering",
+      "note": "ASD's cyber.gov.au went down on the evening of 21 Oct while it issued its own critical PHP alert. Reported back by mid-morning 22 Oct; no patch statement found. The restoration time comes from a single report.",
+      "source": "canberratimes",
+      "unconfirmed": true
+    },
+    {
+      "name": "Australian Bureau of Statistics",
+      "domain": "abs.gov.au",
+      "category": "Government",
+      "country": "Australia",
+      "status": "offline",
+      "note": "Reported temporarily unavailable on the evening of 21 Oct alongside cyber.gov.au. Single report; no restoration notice found, so it is likely back by now.",
+      "source": "acsia",
       "unconfirmed": true
     }
   ]
