@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-05T00:35:00Z",
-  "updated": "2026-12-03T12:35:00Z",
+  "checked": "2026-12-05T06:35:00Z",
+  "updated": "2026-12-05T06:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -350,6 +350,10 @@ window.PHP2SHELL_DATA = {
     "canberratimes": {
       "name": "Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9373541/asd-website-down-after-global-cyber-security-flaw-exposed/"
+    },
+    "cloudways": {
+      "name": "Cloudways",
+      "url": "https://www.cloudways.com/blog/php2shell/"
     }
   },
   "sites": [
@@ -1585,6 +1589,15 @@ window.PHP2SHELL_DATA = {
       "note": "Reported temporarily unavailable on the evening of 21 Oct alongside cyber.gov.au. Single report; no restoration notice found, so it is likely back by now.",
       "source": "acsia",
       "unconfirmed": true
+    },
+    {
+      "name": "Cloudways",
+      "domain": "cloudways.com",
+      "category": "Hosting & Infrastructure",
+      "country": "Global",
+      "status": "protected",
+      "note": "Says it patched every supported PHP version, and older ones, within 48 hours; its status page reported the rollout complete on 22 Oct after brief maintenance downtime. Covers the October fixes.",
+      "source": "cloudways"
     }
   ]
 };
