@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-05T06:35:00Z",
-  "updated": "2026-12-05T06:35:00Z",
+  "checked": "2026-12-05T12:35:00Z",
+  "updated": "2026-12-05T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -1598,6 +1598,34 @@ window.PHP2SHELL_DATA = {
       "status": "protected",
       "note": "Says it patched every supported PHP version, and older ones, within 48 hours; its status page reported the rollout complete on 22 Oct after brief maintenance downtime. Covers the October fixes.",
       "source": "cloudways"
+    },
+    {
+      "category": "Hosting & Infrastructure",
+      "country": "United States",
+      "status": "protected",
+      "source": "cybernewshosts",
+      "name": "Bluehost",
+      "domain": "bluehost.com",
+      "note": "Began patching on 21 Oct and had most servers patched by 22 Oct. Self-managed servers are the customer's to update. Covers the October fixes."
+    },
+    {
+      "category": "Hosting & Infrastructure",
+      "country": "United States",
+      "status": "protected",
+      "source": "cybernewshosts",
+      "name": "HostGator",
+      "domain": "hostgator.com",
+      "note": "Patched alongside Bluehost on 21 to 22 Oct, per a Cybernews survey of hosts. Covers the October fixes; single report.",
+      "unconfirmed": true
+    },
+    {
+      "category": "Hosting & Infrastructure",
+      "country": "Bulgaria",
+      "status": "protected",
+      "source": "cybernewshosts",
+      "name": "SiteGround",
+      "domain": "siteground.com",
+      "note": "Put server-level mitigations in place by 11:30 UTC on 21 Oct, then completed deployment of fixed PHP builds. Covers the October fixes."
     }
   ]
 };
