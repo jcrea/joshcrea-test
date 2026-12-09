@@ -1635,7 +1635,7 @@ window.PHP2SHELL_DATA = {
       "name": "BigCloudy",
       "domain": "bigcloudy.com",
       "category": "Hosting & Infrastructure",
-      "country": "India",
+      "country": "Global",
       "status": "protected",
       "note": "Says the PHP2Shell security update was complete across its managed hosting servers on 22 Oct. Covers the October fixes.",
       "source": "bigcloudy"
