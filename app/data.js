@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-09T06:35:00Z",
-  "updated": "2026-12-05T12:35:00Z",
+  "checked": "2026-12-09T12:35:00Z",
+  "updated": "2026-12-09T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -354,6 +354,10 @@ window.PHP2SHELL_DATA = {
     "cloudways": {
       "name": "Cloudways",
       "url": "https://www.cloudways.com/blog/php2shell/"
+    },
+    "bigcloudy": {
+      "name": "BigCloudy",
+      "url": "https://www.bigcloudy.com/blog/php2shell-security-fixes/"
     }
   },
   "sites": [
@@ -1626,6 +1630,15 @@ window.PHP2SHELL_DATA = {
       "name": "SiteGround",
       "domain": "siteground.com",
       "note": "Put server-level mitigations in place by 11:30 UTC on 21 Oct, then completed deployment of fixed PHP builds. Covers the October fixes."
+    },
+    {
+      "name": "BigCloudy",
+      "domain": "bigcloudy.com",
+      "category": "Hosting & Infrastructure",
+      "country": "India",
+      "status": "protected",
+      "note": "Says the PHP2Shell security update was complete across its managed hosting servers on 22 Oct. Covers the October fixes.",
+      "source": "bigcloudy"
     }
   ]
 };
