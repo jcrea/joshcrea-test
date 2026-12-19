@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-19T06:35:00Z",
-  "updated": "2026-12-09T12:35:00Z",
+  "checked": "2026-12-19T12:36:00Z",
+  "updated": "2026-12-19T12:36:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -358,6 +358,14 @@ window.PHP2SHELL_DATA = {
     "bigcloudy": {
       "name": "BigCloudy",
       "url": "https://www.bigcloudy.com/blog/php2shell-security-fixes/"
+    },
+    "thn_dec17": {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    },
+    "cycode_dec17": {
+      "name": "Cycode",
+      "url": "https://cycode.com/blog/php-security-release-december-2026/"
     }
   },
   "sites": [
