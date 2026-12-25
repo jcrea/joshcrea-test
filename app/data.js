@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-25T06:35:00Z",
-  "updated": "2026-12-25T06:35:00Z",
+  "checked": "2026-12-25T12:36:00Z",
+  "updated": "2026-12-25T12:36:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -370,6 +370,18 @@ window.PHP2SHELL_DATA = {
     "lvportals": {
       "name": "LV portāls",
       "url": "https://lvportals.lv/dienaskartiba/396099-atjaunota-valsts-un-pasvaldibu-iestazu-timeklvietnu-vienotas-platformas-darbiba-no-latvijas-interneta-resursiem-2026"
+    },
+    "devdiscourse_cz": {
+      "name": "Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/3995975-czech-government-takes-website-offline-due-to-php-security-warning"
+    },
+    "koreatimes_php": {
+      "name": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261023/govts-companies-take-websites-offline-over-php-flaws"
+    },
+    "em360_shutdowns": {
+      "name": "EM360Tech",
+      "url": "https://em360tech.com/index%2ephp/tech-articles/php-vulnerabilities-website-shutdowns-europe"
     }
   },
   "sites": [
@@ -1660,6 +1672,44 @@ window.PHP2SHELL_DATA = {
       "status": "recovering",
       "note": "The shared platform hosting state and municipal sites was patched and access from within Latvia was restored by 23:00 on 21 Oct; access from abroad had been restricted.",
       "source": "lvportals"
+    },
+    {
+      "name": "Czech Government Office",
+      "domain": "vlada.gov.cz",
+      "category": "Government",
+      "country": "Czech Republic",
+      "status": "maintenance",
+      "note": "Taken offline at 19:00 on 21 Oct on the cyber watchdog NÚKIB’s advice to apply the PHP security patches; service to return once updates were installed.",
+      "source": "devdiscourse_cz"
+    },
+    {
+      "name": "ITZBund federal websites",
+      "domain": "",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "Germany’s federal IT service provider took several websites offline as a precaution; the digital ministry said no security incidents were known.",
+      "source": "koreatimes_php"
+    },
+    {
+      "name": "Port of Rotterdam",
+      "domain": "portofrotterdam.com",
+      "category": "Transport & Logistics",
+      "country": "Netherlands",
+      "status": "offline",
+      "note": "Website taken offline in the Dutch wave of precautionary shutdowns that followed the NCSC’s lead on 21–22 Oct. Single source so far.",
+      "source": "em360_shutdowns",
+      "unconfirmed": true
+    },
+    {
+      "name": "KNVB",
+      "domain": "knvb.nl",
+      "category": "Entertainment",
+      "country": "Netherlands",
+      "status": "offline",
+      "note": "The Dutch football association’s website was reported among the precautionary shutdowns on 21–22 Oct. Single source so far.",
+      "source": "em360_shutdowns",
+      "unconfirmed": true
     }
   ]
 };
