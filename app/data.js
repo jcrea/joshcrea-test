@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-25T00:35:00Z",
-  "updated": "2026-12-19T12:36:00Z",
+  "checked": "2026-12-25T06:35:00Z",
+  "updated": "2026-12-25T06:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -366,6 +366,10 @@ window.PHP2SHELL_DATA = {
     "cycode_dec17": {
       "name": "Cycode",
       "url": "https://cycode.com/blog/php-security-release-december-2026/"
+    },
+    "lvportals": {
+      "name": "LV portāls",
+      "url": "https://lvportals.lv/dienaskartiba/396099-atjaunota-valsts-un-pasvaldibu-iestazu-timeklvietnu-vienotas-platformas-darbiba-no-latvijas-interneta-resursiem-2026"
     }
   },
   "sites": [
@@ -1647,6 +1651,15 @@ window.PHP2SHELL_DATA = {
       "status": "protected",
       "note": "Says the PHP2Shell security update was complete across its managed hosting servers on 22 Oct. Covers the October fixes.",
       "source": "bigcloudy"
+    },
+    {
+      "name": "Latvian state and municipal websites",
+      "domain": "",
+      "category": "Government",
+      "country": "Latvia",
+      "status": "recovering",
+      "note": "The shared platform hosting state and municipal sites was patched and access from within Latvia was restored by 23:00 on 21 Oct; access from abroad had been restricted.",
+      "source": "lvportals"
     }
   ]
 };
