@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-25T12:36:00Z",
-  "updated": "2026-12-25T12:36:00Z",
+  "checked": "2026-12-25T18:35:00Z",
+  "updated": "2026-12-25T18:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -382,6 +382,14 @@ window.PHP2SHELL_DATA = {
     "em360_shutdowns": {
       "name": "EM360Tech",
       "url": "https://em360tech.com/index%2ephp/tech-articles/php-vulnerabilities-website-shutdowns-europe"
+    },
+    "seznam_cz": {
+      "name": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vlady-odstavuji-webovy-kvuli-bezpecnostnim-chybam-v-programovacim-jazyku-318436"
+    },
+    "ctk_cvut": {
+      "name": "ČTK (České noviny)",
+      "url": "https://www.ceskenoviny.cz/zpravy/hackeri-zautocili-na-cvut-univerzita-odstavila-cast-systemu/2891531"
     }
   },
   "sites": [
@@ -1678,9 +1686,9 @@ window.PHP2SHELL_DATA = {
       "domain": "vlada.gov.cz",
       "category": "Government",
       "country": "Czech Republic",
-      "status": "maintenance",
-      "note": "Taken offline at 19:00 on 21 Oct on the cyber watchdog NÚKIB’s advice to apply the PHP security patches; service to return once updates were installed.",
-      "source": "devdiscourse_cz"
+      "status": "recovering",
+      "note": "Taken offline at 19:00 on 21 Oct to apply the PHP patches; the office said shortly after 21:00 that the site was accessible again.",
+      "source": "seznam_cz"
     },
     {
       "name": "ITZBund federal websites",
@@ -1710,6 +1718,15 @@ window.PHP2SHELL_DATA = {
       "note": "The Dutch football association’s website was reported among the precautionary shutdowns on 21–22 Oct. Single source so far.",
       "source": "em360_shutdowns",
       "unconfirmed": true
+    },
+    {
+      "name": "Czech Technical University (ČVUT)",
+      "domain": "cvut.cz",
+      "category": "Education",
+      "country": "Czech Republic",
+      "status": "disrupted",
+      "note": "Hit by an attack exploiting PHP flaws on 21–22 Oct; the university stopped it, took part of its systems offline and blocked all vulnerable PHP systems. It later said it found no data leak.",
+      "source": "ctk_cvut"
     }
   ]
 };
