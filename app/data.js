@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-26T06:35:00Z",
-  "updated": "2026-12-25T18:35:00Z",
+  "checked": "2026-12-26T12:36:00Z",
+  "updated": "2026-12-26T12:36:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -390,6 +390,14 @@ window.PHP2SHELL_DATA = {
     "ctk_cvut": {
       "name": "ČTK (České noviny)",
       "url": "https://www.ceskenoviny.cz/zpravy/hackeri-zautocili-na-cvut-univerzita-odstavila-cast-systemu/2891531"
+    },
+    "berliner_zeitung": {
+      "name": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/php-php2shell-sicherheitsluecken-webserver-update-10518232"
+    },
+    "hessenschau": {
+      "name": "hessenschau",
+      "url": "https://www.hessenschau.de/panorama/php-sicherheitsluecke-zahlreiche-behoerden-webseiten-in-hessen-abgeschaltet-v3,sicherheitsprobleme-hacker-webseiten-100.html"
     }
   },
   "sites": [
@@ -1727,6 +1735,52 @@ window.PHP2SHELL_DATA = {
       "status": "disrupted",
       "note": "Hit by an attack exploiting PHP flaws on 21–22 Oct; the university stopped it, took part of its systems offline and blocked all vulnerable PHP systems. It later said it found no data leak.",
       "source": "ctk_cvut"
+    },
+    {
+      "name": "Robert Koch Institute",
+      "domain": "rki.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "Taken offline temporarily as a precaution on 21 Oct while the PHP flaws were fixed.",
+      "source": "berliner_zeitung"
+    },
+    {
+      "name": "Bundeskriminalamt (BKA)",
+      "domain": "bka.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "A spokesperson said the site was temporarily unreachable for security reasons while the PHP flaws were fixed (21 Oct).",
+      "source": "hessenschau"
+    },
+    {
+      "name": "Bundespolizei",
+      "domain": "bundespolizei.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "Taken offline temporarily as a precaution on 21 Oct while the PHP flaws were fixed.",
+      "source": "berliner_zeitung"
+    },
+    {
+      "name": "German Customs (Zoll)",
+      "domain": "zoll.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "Taken offline temporarily as a precaution on 21 Oct while the PHP flaws were fixed.",
+      "source": "berliner_zeitung"
+    },
+    {
+      "name": "Bundesnachrichtendienst (BND)",
+      "domain": "bnd.bund.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "maintenance",
+      "note": "Taken offline temporarily as a precaution on 21 Oct while the PHP flaws were fixed. Single source so far.",
+      "source": "berliner_zeitung",
+      "unconfirmed": true
     }
   ]
 };
