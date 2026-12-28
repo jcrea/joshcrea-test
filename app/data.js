@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-28T00:35:00Z",
-  "updated": "2026-12-26T12:36:00Z",
+  "checked": "2026-12-28T06:35:00Z",
+  "updated": "2026-12-28T06:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -398,6 +398,10 @@ window.PHP2SHELL_DATA = {
     "hessenschau": {
       "name": "hessenschau",
       "url": "https://www.hessenschau.de/panorama/php-sicherheitsluecke-zahlreiche-behoerden-webseiten-in-hessen-abgeschaltet-v3,sicherheitsprobleme-hacker-webseiten-100.html"
+    },
+    "puntoinformatico": {
+      "name": "Punto Informatico",
+      "url": "https://www.punto-informatico.it/php2shell-650-url-delle-pa-sono-potenzialmente-vulnerabili/"
     }
   },
   "sites": [
@@ -1781,6 +1785,15 @@ window.PHP2SHELL_DATA = {
       "note": "Taken offline temporarily as a precaution on 21 Oct while the PHP flaws were fixed. Single source so far.",
       "source": "berliner_zeitung",
       "unconfirmed": true
+    },
+    {
+      "name": "Italian public administration websites",
+      "domain": "",
+      "category": "Government",
+      "country": "Italy",
+      "status": "at-risk",
+      "note": "Italy’s CERT-AgID found at least 650 public-administration sites running vulnerable PHP versions in late October. Potentially exposed, not confirmed compromised.",
+      "source": "puntoinformatico"
     }
   ]
 };
