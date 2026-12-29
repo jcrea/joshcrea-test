@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-29T00:35:00Z",
-  "updated": "2026-12-28T06:35:00Z",
+  "checked": "2026-12-29T06:35:00Z",
+  "updated": "2026-12-29T06:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -402,6 +402,14 @@ window.PHP2SHELL_DATA = {
     "puntoinformatico": {
       "name": "Punto Informatico",
       "url": "https://www.punto-informatico.it/php2shell-650-url-delle-pa-sono-potenzialmente-vulnerabili/"
+    },
+    "tecnoblog_br": {
+      "name": "Tecnoblog",
+      "url": "https://tecnoblog.net/noticias/falha-grave-no-php-pode-tirar-sites-e-servicos-publicos-do-ar/"
+    },
+    "investnews_br": {
+      "name": "InvestNews",
+      "url": "https://investnews.com.br/negocios/falhas-no-php-sistemas-fora-ar-brasil/amp/"
     }
   },
   "sites": [
@@ -1794,6 +1802,25 @@ window.PHP2SHELL_DATA = {
       "status": "at-risk",
       "note": "Italy’s CERT-AgID found at least 650 public-administration sites running vulnerable PHP versions in late October. Potentially exposed, not confirmed compromised.",
       "source": "puntoinformatico"
+    },
+    {
+      "name": "Anatel",
+      "domain": "anatel.gov.br",
+      "category": "Government",
+      "country": "Brazil",
+      "status": "maintenance",
+      "note": "Brazil’s telecoms regulator temporarily restricted access to its digital services while servers were updated, 21–22 Oct. No breach reported; current status not reported.",
+      "source": "tecnoblog_br"
+    },
+    {
+      "name": "Brazilian Federal Justice systems (SEI)",
+      "domain": "",
+      "category": "Government",
+      "country": "Brazil",
+      "status": "maintenance",
+      "note": "Federal Justice bodies temporarily restricted access to digital systems, including the SEI document and case system, in late October. No breach reported. Single source so far.",
+      "source": "investnews_br",
+      "unconfirmed": true
     }
   ]
 };
