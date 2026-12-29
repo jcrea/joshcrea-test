@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-29T06:35:00Z",
-  "updated": "2026-12-29T06:35:00Z",
+  "checked": "2026-12-29T12:35:00Z",
+  "updated": "2026-12-29T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -410,6 +410,18 @@ window.PHP2SHELL_DATA = {
     "investnews_br": {
       "name": "InvestNews",
       "url": "https://investnews.com.br/negocios/falhas-no-php-sistemas-fora-ar-brasil/amp/"
+    },
+    "selectra_fr": {
+      "name": "Selectra",
+      "url": "https://selectra.info/telecom/actualites/marche/failles-php-sites-coupes-21-octobre-internet"
+    },
+    "mediaterranee": {
+      "name": "Mediaterranee",
+      "url": "https://www.mediaterranee.com/1942026-impotsgouv-ameli-perturbes-le-jour-des-correctifs-critiques-php.html"
+    },
+    "parismatch_be": {
+      "name": "Paris Match Belgique",
+      "url": "https://www.parismatch.be/actualites/2026/10/22/faille-de-securite-critique-plusieurs-sites-belges-sont-toujours-hors-ligne-ce-jeudi-ZUHEMD5RFJCPFMROMGYNSY4NJE/"
     }
   },
   "sites": [
@@ -1821,6 +1833,61 @@ window.PHP2SHELL_DATA = {
       "note": "Federal Justice bodies temporarily restricted access to digital systems, including the SEI document and case system, in late October. No breach reported. Single source so far.",
       "source": "investnews_br",
       "unconfirmed": true
+    },
+    {
+      "name": "impots.gouv.fr",
+      "domain": "impots.gouv.fr",
+      "category": "Government",
+      "country": "France",
+      "status": "maintenance",
+      "note": "French tax site showed a maintenance page from the afternoon of 21 Oct as a precaution, not a hack; personal tax accounts stayed reachable. Reported in maintenance again on 19 Nov for the follow-up PHP fixes.",
+      "source": "selectra_fr"
+    },
+    {
+      "name": "Météo-France",
+      "domain": "meteofrance.com",
+      "category": "Government",
+      "country": "France",
+      "status": "maintenance",
+      "note": "Closed all its websites as a precaution on the afternoon of 21 Oct; not a hack. Current status not reported.",
+      "source": "selectra_fr"
+    },
+    {
+      "name": "Ameli (French health insurance)",
+      "domain": "ameli.fr",
+      "category": "Government",
+      "country": "France",
+      "status": "maintenance",
+      "note": "Reported disrupted on 19 Nov, the day of the follow-up PHP fixes. Single source so far.",
+      "source": "mediaterranee",
+      "unconfirmed": true
+    },
+    {
+      "name": "CREG",
+      "domain": "creg.be",
+      "category": "Government",
+      "country": "Belgium",
+      "status": "maintenance",
+      "note": "Belgian energy regulator. Taken offline as a precaution on 21–22 Oct; Belgium’s CCB reported no attacks on Belgian sites. Current status not reported.",
+      "source": "parismatch_be"
+    },
+    {
+      "name": "DPG Media websites",
+      "domain": "dpgmedia.be",
+      "category": "News & Media",
+      "country": "Belgium",
+      "status": "maintenance",
+      "note": "Publisher’s websites. Taken offline as a precaution on 21–22 Oct; Belgium’s CCB reported no attacks on Belgian sites. Current status not reported.",
+      "source": "parismatch_be"
+    },
+    {
+      "name": "Smartschool",
+      "domain": "smartschool.be",
+      "category": "Education",
+      "country": "Belgium",
+      "status": "maintenance",
+      "note": "School platform said it would stay inaccessible until the security issues were resolved. Taken offline as a precaution on 21–22 Oct; Belgium’s CCB reported no attacks on Belgian sites. Current status not reported.",
+      "source": "parismatch_be"
     }
   ]
 };
