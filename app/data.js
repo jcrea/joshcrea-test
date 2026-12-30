@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-30T00:35:00Z",
-  "updated": "2026-12-30T00:35:00Z",
+  "checked": "2026-12-30T06:35:00Z",
+  "updated": "2026-12-30T06:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -426,6 +426,14 @@ window.PHP2SHELL_DATA = {
     "salzburg24": {
       "name": "Salzburg24",
       "url": "https://www.salzburg24.at/news/salzburg/cyber-sicherheitsluecke-bedroht-weltweit-millionen-websites-uni-salzburg-und-cineplexx-vorsorglich-offline-art-342097"
+    },
+    "bs_ch": {
+      "name": "Kanton Basel-Stadt (press release)",
+      "url": "https://www.bs.ch/medienmitteilungen/pd/2026-update-kantonale-webseiten-und-applikationen-sukzessive-wieder-im-normalen-betrieb"
+    },
+    "bluewin_ticker": {
+      "name": "blue News live ticker",
+      "url": "https://www.bluewin.ch/de/digital/php2shell-news-ticker-li.3643861"
     }
   },
   "sites": [
@@ -1901,6 +1909,25 @@ window.PHP2SHELL_DATA = {
       "status": "maintenance",
       "note": "Took its main website offline as a precaution on 21 Oct, along with LimeSurvey, its sports portal and the ePas+ service portal. No breach reported; current status not reported.",
       "source": "salzburg24"
+    },
+    {
+      "name": "Canton of Basel-Stadt websites",
+      "domain": "bs.ch",
+      "category": "Government",
+      "country": "Switzerland",
+      "status": "recovering",
+      "note": "Canton took affected websites offline as a precaution in October; sites that could be secured were brought back one by one from the Wednesday night. Canton reports no security incident caused by the flaw.",
+      "source": "bs_ch"
+    },
+    {
+      "name": "EPFL",
+      "domain": "epfl.ch",
+      "category": "Education",
+      "country": "Switzerland",
+      "status": "maintenance",
+      "note": "Reported offline in October (live-ticker headline: \"Auch ETH Lausanne war offline\"). Single source so far; current status not reported.",
+      "source": "bluewin_ticker",
+      "unconfirmed": true
     }
   ]
 };
