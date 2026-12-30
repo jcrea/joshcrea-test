@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-29T18:35:00Z",
-  "updated": "2026-12-29T12:35:00Z",
+  "checked": "2026-12-30T00:35:00Z",
+  "updated": "2026-12-30T00:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -422,6 +422,10 @@ window.PHP2SHELL_DATA = {
     "parismatch_be": {
       "name": "Paris Match Belgique",
       "url": "https://www.parismatch.be/actualites/2026/10/22/faille-de-securite-critique-plusieurs-sites-belges-sont-toujours-hors-ligne-ce-jeudi-ZUHEMD5RFJCPFMROMGYNSY4NJE/"
+    },
+    "salzburg24": {
+      "name": "Salzburg24",
+      "url": "https://www.salzburg24.at/news/salzburg/cyber-sicherheitsluecke-bedroht-weltweit-millionen-websites-uni-salzburg-und-cineplexx-vorsorglich-offline-art-342097"
     }
   },
   "sites": [
@@ -1888,6 +1892,15 @@ window.PHP2SHELL_DATA = {
       "status": "maintenance",
       "note": "School platform said it would stay inaccessible until the security issues were resolved. Taken offline as a precaution on 21–22 Oct; Belgium’s CCB reported no attacks on Belgian sites. Current status not reported.",
       "source": "parismatch_be"
+    },
+    {
+      "name": "University of Salzburg",
+      "domain": "plus.ac.at",
+      "category": "Education",
+      "country": "Austria",
+      "status": "maintenance",
+      "note": "Took its main website offline as a precaution on 21 Oct, along with LimeSurvey, its sports portal and the ePas+ service portal. No breach reported; current status not reported.",
+      "source": "salzburg24"
     }
   ]
 };
