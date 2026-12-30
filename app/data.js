@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-30T06:35:00Z",
-  "updated": "2026-12-30T06:35:00Z",
+  "checked": "2026-12-30T12:35:00Z",
+  "updated": "2026-12-30T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -434,6 +434,10 @@ window.PHP2SHELL_DATA = {
     "bluewin_ticker": {
       "name": "blue News live ticker",
       "url": "https://www.bluewin.ch/de/digital/php2shell-news-ticker-li.3643861"
+    },
+    "hessenschau_online": {
+      "name": "hessenschau",
+      "url": "https://www.hessenschau.de/wirtschaft/php-sicherheitsluecke-ministerien-wieder-online-dienste-teils-weiter-gestoert-v3,sicherheitsluecke-online-100.html"
     }
   },
   "sites": [
@@ -1928,6 +1932,15 @@ window.PHP2SHELL_DATA = {
       "note": "Reported offline in October (live-ticker headline: \"Auch ETH Lausanne war offline\"). Single source so far; current status not reported.",
       "source": "bluewin_ticker",
       "unconfirmed": true
+    },
+    {
+      "name": "Hesse state ministry websites",
+      "domain": "hessen.de",
+      "category": "Government",
+      "country": "Germany",
+      "status": "recovering",
+      "note": "Numerous Hesse authority websites were switched off after the October PHP warning. Ministries reported back online afterwards, with some services still disrupted.",
+      "source": "hessenschau_online"
     }
   ]
 };
