@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-31T06:35:00Z",
-  "updated": "2026-12-30T12:35:00Z",
+  "checked": "2026-12-31T12:35:00Z",
+  "updated": "2026-12-31T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -438,6 +438,18 @@ window.PHP2SHELL_DATA = {
     "hessenschau_online": {
       "name": "hessenschau",
       "url": "https://www.hessenschau.de/wirtschaft/php-sicherheitsluecke-ministerien-wieder-online-dienste-teils-weiter-gestoert-v3,sicherheitsluecke-online-100.html"
+    },
+    "dutchnews_oct": {
+      "name": "DutchNews.nl",
+      "url": "https://www.dutchnews.nl/2026/10/government-websites-taken-offline-over-hacking-vulnerabilities/"
+    },
+    "omroepbrabant_jbz": {
+      "name": "Omroep Brabant",
+      "url": "https://www.omroepbrabant.nl/nieuws/6031848/lek-in-programmeertaal-website-jeroen-bosch-ziekenhuis-offline"
+    },
+    "welingelicht_zh": {
+      "name": "Welingelichte Kringen",
+      "url": "https://www.welingelichtekringen.nl/gezondheid/meerdere-sites-van-ziekenhuizen-uit-de-lucht-om-php-waarschuwing"
     }
   },
   "sites": [
@@ -1941,6 +1953,43 @@ window.PHP2SHELL_DATA = {
       "status": "recovering",
       "note": "Numerous Hesse authority websites were switched off after the October PHP warning. Ministries reported back online afterwards, with some services still disrupted.",
       "source": "hessenschau_online"
+    },
+    {
+      "name": "Schiphol app",
+      "domain": "schiphol.nl",
+      "category": "Transport & Logistics",
+      "country": "Netherlands",
+      "status": "disrupted",
+      "note": "Airport app stopped showing live flight information during the October PHP warning. Current status not reported.",
+      "source": "dutchnews_oct"
+    },
+    {
+      "name": "UWV sick-reporting tool",
+      "domain": "uwv.nl",
+      "category": "Government",
+      "country": "Netherlands",
+      "status": "maintenance",
+      "note": "Dutch benefits agency took an online sick-reporting tool offline during the October PHP warning. Current status not reported.",
+      "source": "dutchnews_oct"
+    },
+    {
+      "name": "Jeroen Bosch Ziekenhuis",
+      "domain": "jbz.nl",
+      "category": "Healthcare",
+      "country": "Netherlands",
+      "status": "maintenance",
+      "note": "Hospital website taken offline on the afternoon of 21 Oct; patients could still view records and manage appointments, and care was not affected. Current status not reported.",
+      "source": "omroepbrabant_jbz"
+    },
+    {
+      "name": "Maastricht UMC+",
+      "domain": "mumc.nl",
+      "category": "Healthcare",
+      "country": "Netherlands",
+      "status": "maintenance",
+      "note": "Among several hospital websites taken down after the PHP warning on 21 Oct. Single source so far; current status not reported.",
+      "source": "welingelicht_zh",
+      "unconfirmed": true
     }
   ]
 };
