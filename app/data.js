@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2026-12-31T12:35:00Z",
-  "updated": "2026-12-31T12:35:00Z",
+  "checked": "2026-12-31T18:35:00Z",
+  "updated": "2026-12-31T18:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -450,6 +450,14 @@ window.PHP2SHELL_DATA = {
     "welingelicht_zh": {
       "name": "Welingelichte Kringen",
       "url": "https://www.welingelichtekringen.nl/gezondheid/meerdere-sites-van-ziekenhuizen-uit-de-lucht-om-php-waarschuwing"
+    },
+    "vlaanderen": {
+      "name": "Vlaanderen.be (Flemish government)",
+      "url": "https://www.vlaanderen.be/intern/nieuwsberichten/websites-stap-voor-stap-weer-online-na-beveiligingsupdate"
+    },
+    "vrt_liveblog": {
+      "name": "VRT NWS liveblog",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/websites-van-vlaamse-overheid-en-smartschool-offline-na-lekken-i~1792586431409/"
     }
   },
   "sites": [
@@ -1904,9 +1912,9 @@ window.PHP2SHELL_DATA = {
       "domain": "dpgmedia.be",
       "category": "News & Media",
       "country": "Belgium",
-      "status": "maintenance",
-      "note": "Publisher’s websites. Taken offline as a precaution on 21–22 Oct; Belgium’s CCB reported no attacks on Belgian sites. Current status not reported.",
-      "source": "parismatch_be"
+      "status": "recovering",
+      "note": "Publisher’s websites were taken offline as a precaution on 21–22 Oct and reported back online after a software update.",
+      "source": "vrt_liveblog"
     },
     {
       "name": "Smartschool",
@@ -1990,6 +1998,24 @@ window.PHP2SHELL_DATA = {
       "note": "Among several hospital websites taken down after the PHP warning on 21 Oct. Single source so far; current status not reported.",
       "source": "welingelicht_zh",
       "unconfirmed": true
+    },
+    {
+      "name": "Flemish government websites",
+      "domain": "vlaanderen.be",
+      "category": "Government",
+      "country": "Belgium",
+      "status": "recovering",
+      "note": "Flemish government took its websites offline as a precaution on 21 Oct; once the patch was available from 16:00 that day, sites came back step by step.",
+      "source": "vlaanderen"
+    },
+    {
+      "name": "Roularta Media websites",
+      "domain": "roularta.be",
+      "category": "News & Media",
+      "country": "Belgium",
+      "status": "maintenance",
+      "note": "Some of the publisher’s websites were temporarily unavailable on 21 Oct. Current status not reported.",
+      "source": "vrt_liveblog"
     }
   ]
 };
