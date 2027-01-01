@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2027-01-01T06:35:00Z",
-  "updated": "2026-12-31T18:35:00Z",
+  "checked": "2027-01-01T12:35:00Z",
+  "updated": "2027-01-01T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -458,6 +458,10 @@ window.PHP2SHELL_DATA = {
     "vrt_liveblog": {
       "name": "VRT NWS liveblog",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/websites-van-vlaamse-overheid-en-smartschool-offline-na-lekken-i~1792586431409/"
+    },
+    "androidcompl": {
+      "name": "android.com.pl",
+      "url": "https://android.com.pl/tech/1098016-wylaczone-strony-rzadowe-php2shell/"
     }
   },
   "sites": [
@@ -2016,6 +2020,15 @@ window.PHP2SHELL_DATA = {
       "status": "maintenance",
       "note": "Some of the publisher’s websites were temporarily unavailable on 21 Oct. Current status not reported.",
       "source": "vrt_liveblog"
+    },
+    {
+      "name": "Polish Public Information Bulletin (BIP) sites on SSDIP",
+      "domain": "",
+      "category": "Government",
+      "country": "Poland",
+      "status": "maintenance",
+      "note": "Poland’s Central IT Centre (COI) temporarily switched off BIP public-information sites running on its SSDIP system in October. No breach reported; current status not reported.",
+      "source": "androidcompl"
     }
   ]
 };
