@@ -1,7 +1,7 @@
 // PHP2Shell tracker dataset. Edited by the scheduled update job; see app/UPDATING.md.
 window.PHP2SHELL_DATA = {
-  "checked": "2027-01-02T06:35:00Z",
-  "updated": "2027-01-01T12:35:00Z",
+  "checked": "2027-01-02T12:35:00Z",
+  "updated": "2027-01-02T12:35:00Z",
   "sources": {
     "record": {
       "name": "The Record",
@@ -462,6 +462,10 @@ window.PHP2SHELL_DATA = {
     "androidcompl": {
       "name": "android.com.pl",
       "url": "https://android.com.pl/tech/1098016-wylaczone-strony-rzadowe-php2shell/"
+    },
+    "aap_illawarra": {
+      "name": "Illawarra Mercury (AAP)",
+      "url": "https://www.illawarramercury.com.au/story/9373072/government-websites-hit-as-part-of-global-security-flaw/"
     }
   },
   "sites": [
@@ -1693,10 +1697,9 @@ window.PHP2SHELL_DATA = {
       "domain": "abs.gov.au",
       "category": "Government",
       "country": "Australia",
-      "status": "offline",
-      "note": "Reported temporarily unavailable on the evening of 21 Oct alongside cyber.gov.au. Single report; no restoration notice found, so it is likely back by now.",
-      "source": "acsia",
-      "unconfirmed": true
+      "status": "recovering",
+      "note": "Unavailable during the October outage that also hit cyber.gov.au; reported restored soon after.",
+      "source": "aap_illawarra"
     },
     {
       "name": "Cloudways",
@@ -2029,6 +2032,15 @@ window.PHP2SHELL_DATA = {
       "status": "maintenance",
       "note": "Poland’s Central IT Centre (COI) temporarily switched off BIP public-information sites running on its SSDIP system in October. No breach reported; current status not reported.",
       "source": "androidcompl"
+    },
+    {
+      "name": "Jobs and Skills Australia",
+      "domain": "jobsandskills.gov.au",
+      "category": "Government",
+      "country": "Australia",
+      "status": "recovering",
+      "note": "Unavailable during the October outage alongside the ABS; reported restored soon after.",
+      "source": "aap_illawarra"
     }
   ]
 };
